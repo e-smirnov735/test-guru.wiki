@@ -1,3 +1,4 @@
 # Таблица связей для проекта Тест-Гуру
 
-![test drawio](https://user-images.githubusercontent.com/45107243/224504620-00272c7e-beec-44d3-affb-ee693230acf0.svg)
+![test2 drawio](https://user-images.githubusercontent.com/45107243/224510622-aa4b1ebf-717c-40b6-8d5b-80c9088e1336.svg)
+
